@@ -1,6 +1,6 @@
 Estou fazendo a 1ª versão do meu sistema de requisição.
 
-Aqui irei documentar e anotar duvidas que tive durante o processo.
+Aqui irei documentar e anotar duvidas e o que eu fiz durante o processo.
 
 Necessidade: Depois de 4 anos trabalhando como Auxiliar de Almoxarife eu notei que mesmo que os métodos construtivos evoluem conforme o passar dos anos, a metodologia referente à alguns setores se mantém arcaicas e desvalorizadas.
 Contudo juntei algumas necessidades que encontrei nesse tempo e que algumas linhas de código se tornariam melhores de manusear, dito isso, segue a lista de necessidades encontradas:
